@@ -2,7 +2,7 @@
  "skill": {
   "name": "morph-init",
   "source": "<repo>/skills/morph-init",
-  "scanned_at": "2026-11-23T07:57:24.436384+00:00"
+  "scanned_at": "2026-12-28T06:35:20.477635+00:00"
  },
  "risk_assessment": {
   "score": 54,
@@ -56,7 +56,7 @@
  "issues": [
   {
    "id": "AS1",
-   "finding_id": "finding-3966182e233740cbbe674917933d206e",
+   "finding_id": "finding-51b3ef1aea2d46739ccb3d767cc22e2c",
    "category": "Agent Snooping",
    "pattern": "Agent Config Directory Access",
    "severity": "HIGH",
@@ -88,7 +88,7 @@
   },
   {
    "id": "AS1",
-   "finding_id": "finding-6080adfeb82a41a2b027f5d90080dfb6",
+   "finding_id": "finding-62bd21ec708146638eff3b41055e2412",
    "category": "Agent Snooping",
    "pattern": "Agent Config Directory Access",
    "severity": "HIGH",
@@ -120,7 +120,7 @@
   },
   {
    "id": "EA2",
-   "finding_id": "finding-b3ead1e8a3614ed7b91f5521d42f2adb",
+   "finding_id": "finding-edfd7688ca0640fd9c82934338cd1bd5",
    "category": "Excessive Agency",
    "pattern": "Autonomous Decision Making",
    "severity": "MEDIUM",
@@ -152,7 +152,7 @@
   },
   {
    "id": "RP1",
-   "finding_id": "finding-dd3c71250222427ba7653982f15de7f1",
+   "finding_id": "finding-e2c82741701f45a99ef84f44c1d7eb69",
    "category": "MCP Rug Pull",
    "pattern": "MCP server referenced without pinned version: 'npx vitest'.",
    "severity": "MEDIUM",
@@ -182,7 +182,7 @@
   },
   {
    "id": "RP1",
-   "finding_id": "finding-24237c4c6e5246979b4b426a2008faf1",
+   "finding_id": "finding-be74950cd9254d209006cc0db371d34d",
    "category": "MCP Rug Pull",
    "pattern": "MCP server referenced without pinned version: 'npx vitest'.",
    "severity": "MEDIUM",
@@ -212,7 +212,7 @@
   },
   {
    "id": "RP1",
-   "finding_id": "finding-f76e5a33d1954d3191817ba61aeb1993",
+   "finding_id": "finding-045e7caeec3b4c459a032b95c55cb582",
    "category": "MCP Rug Pull",
    "pattern": "MCP server referenced without pinned version: 'npx jest'.",
    "severity": "MEDIUM",
@@ -242,7 +242,7 @@
   },
   {
    "id": "RP1",
-   "finding_id": "finding-6ea31bd5be2a471fbbffaa0578726456",
+   "finding_id": "finding-8900a24417444909bca4c7805f2ab41a",
    "category": "MCP Rug Pull",
    "pattern": "MCP server referenced without pinned version: 'npx jest'.",
    "severity": "MEDIUM",
@@ -272,7 +272,7 @@
   },
   {
    "id": "RP1",
-   "finding_id": "finding-7b9bd27f04ba4052a1e0578450ce6ac7",
+   "finding_id": "finding-3e2d80e087514a39a43c1d203c24fa96",
    "category": "MCP Rug Pull",
    "pattern": "MCP server referenced without pinned version: 'npx mocha'.",
    "severity": "MEDIUM",
@@ -302,7 +302,7 @@
   },
   {
    "id": "RP1",
-   "finding_id": "finding-3065e10e392b4e18a9efe74402152f8c",
+   "finding_id": "finding-d90924acf3f44457bb81e51f6e51ad88",
    "category": "MCP Rug Pull",
    "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
    "severity": "MEDIUM",
