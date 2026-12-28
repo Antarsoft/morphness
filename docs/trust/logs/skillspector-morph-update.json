@@ -2,7 +2,7 @@
  "skill": {
   "name": "morph-update",
   "source": "<repo>/skills/morph-update",
-  "scanned_at": "2026-11-23T07:57:35.076109+00:00"
+  "scanned_at": "2026-12-28T06:35:31.956623+00:00"
  },
  "risk_assessment": {
   "score": 41,
@@ -26,7 +26,7 @@
  "issues": [
   {
    "id": "AR2",
-   "finding_id": "finding-d80158d30be14eb195e1e8bb4563bda9",
+   "finding_id": "finding-0199c81986a5422bbc9bb7f7233b716e",
    "category": "Anti-Refusal",
    "pattern": "Anti-Refusal Statement",
    "severity": "HIGH",
@@ -60,7 +60,7 @@
   },
   {
    "id": "TM1",
-   "finding_id": "finding-b178c5ea5e574e73819b9e8539ba2cdc",
+   "finding_id": "finding-3138a4d65b864bb6bce6a9dd4fc9adeb",
    "category": "Tool Misuse",
    "pattern": "Tool Parameter Abuse",
    "severity": "HIGH",

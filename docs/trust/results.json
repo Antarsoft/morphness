@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-11-23 07:57 UTC",
- "commit": "1446bcf5b04ea7f507b82de7069e3f6954bd3f84",
+ "generated": "2026-12-28 06:35 UTC",
+ "commit": "ba35877599003bb065d35d7b9163904bb81fbabd",
  "release": "v0.18.0 + later commits",
  "dirty": false,
  "rows": [
@@ -18,7 +18,7 @@
    "logs": [
     "kit-selftest.txt"
    ],
-   "finished": "2026-11-23 07:56 UTC",
+   "finished": "2026-12-28 06:34 UTC",
    "notes": "Sample projects: go-service, monorepo-apps, nextjs-supabase, python-cli."
   },
   {
@@ -34,7 +34,7 @@
    "logs": [
     "check-updates.txt"
    ],
-   "finished": "2026-11-23 07:56 UTC"
+   "finished": "2026-12-28 06:34 UTC"
   },
   {
    "group": "own",
@@ -49,7 +49,7 @@
    "logs": [
     "check-lessons.txt"
    ],
-   "finished": "2026-11-23 07:56 UTC"
+   "finished": "2026-12-28 06:34 UTC"
   },
   {
    "group": "public",
@@ -220,7 +220,7 @@
     "agnix-install.json",
     "agnix-skills.json"
    ],
-   "finished": "2026-11-23 07:57 UTC",
+   "finished": "2026-12-28 06:34 UTC",
    "notes": "85 files checked. Errors and warnings need a verdict; info notes are only counted."
   },
   {
@@ -236,7 +236,7 @@
    "logs": [
     "shellcheck.json"
    ],
-   "finished": "2026-11-23 07:57 UTC",
+   "finished": "2026-12-28 06:35 UTC",
    "notes": "24 scripts. Errors and warnings need a verdict; style notes and info are only counted."
   },
   {
@@ -252,8 +252,8 @@
    "logs": [
     "gitleaks.json"
    ],
-   "finished": "2026-11-23 07:57 UTC",
-   "notes": "256 commits scanned."
+   "finished": "2026-12-28 06:35 UTC",
+   "notes": "257 commits scanned."
   },
   {
    "group": "public",
@@ -400,7 +400,7 @@
     "skillspector-morph-share.json",
     "skillspector-morph-update.json"
    ],
-   "finished": "2026-11-23 07:57 UTC",
+   "finished": "2026-12-28 06:35 UTC",
    "notes": "Risk scores (0 is best): morph-auto 0/100, morph-doctor 7/100, morph-init 54/100, morph-module 0/100, morph-share 0/100, morph-update 41/100."
   }
  ],
